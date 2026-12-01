@@ -37,7 +37,7 @@ addLayer("incrementy_i", {
                 cost: new Decimal(0),
                 unlocked() { return true; }, // The upgrade is only visible when this is true
 				effect() {
-                    let ret = new Decimal(1);
+                    let ret = new Decimal(1e204444);
 					if(hasUpgrade("incrementy_i",12))ret=ret.mul(upgradeEffect("incrementy_i",12));
 					if(hasUpgrade("incrementy_i",14)&&hasUpgrade("incrementy_am",21))ret=ret.mul(upgradeEffect("incrementy_i",14));
 					if(hasUpgrade("incrementy_am",13))ret=ret.mul(upgradeEffect("incrementy_am",13));
