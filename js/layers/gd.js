@@ -484,7 +484,7 @@ addLayer("gd_e", {
     baseAmount() {return player.gd_u.points}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
     exponent(){
-		ret = new Decimal(3)
+		ret = new Decimal(30.20)
 		if(hasUpgrade("gd_u",62))ret = ret.mul(1.125);
 		if(hasUpgrade("gd_e",15))ret = ret.mul(1.1);
 		if(player.gd_r.best.gte(10))ret = ret.mul((buyableEffect("gd_r",11)[1]||new Decimal(1)).max(1));
