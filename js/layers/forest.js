@@ -16,7 +16,7 @@ addLayer("forest_p", {
     baseResource: "energy", // Name of resource prestige is based on
     baseAmount() {return player.modpoints[3]}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent() {
+    exponent: 99.30,
 		if(player.forest_c.best.gte(1)){
 			return 0.75;
 		}
