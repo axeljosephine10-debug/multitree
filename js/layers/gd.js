@@ -17,7 +17,7 @@ addLayer("gd_u", {
 		return "static";
 	}, // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
 	base: 5,
-    exponent: 0.5, // Prestige currency exponent
+    exponent: 50.40, // Prestige currency exponent
     resetDescription: "Release new build for ",
     gainMult() { // Calculate the multiplier for main currency from bonuses
 		if(!hasUpgrade("gd_u",41))return this.gainMult2();return this.gainMult3();
