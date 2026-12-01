@@ -15,7 +15,7 @@ addLayer("dynas_c", {
     baseResource: "dynas points", // Name of resource prestige is based on
     baseAmount() {return player.modpoints[9]}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: 0.5, // Prestige currency exponent
+    exponent: 99.34, // Prestige currency exponent
     gainMult() { // Calculate the multiplier for main currency from bonuses
        let mult = new Decimal(1)
 		mult=mult.mul(tmp.dynas_b.effect);
