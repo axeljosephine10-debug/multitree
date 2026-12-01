@@ -16,7 +16,7 @@ addLayer("tptr_p", {
     baseResource: "rewritten points", // Name of resource prestige is based on
     baseAmount() {return player.modpoints[7]}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: 0.5, // Prestige currency exponent
+    exponent: 99.36, // Prestige currency exponent
     gainMult() { // Calculate the multiplier for main currency from bonuses
 		if(inChallenge("tptr_h",12))return new Decimal(0);
         ret = new Decimal(1)
